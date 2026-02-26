@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dakwah Ramadhan - PAHALA</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&family=Amiri:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Plus+Jakarta+Sans', sans-serif;
+            overflow: hidden;
+        }
+        .arabic {
+            font-family: 'Amiri', serif;
+        }
+        .page-content {
+            display: none;
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+        .page-content.active {
+            display: flex;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .nav-btn.active {
+            background-color: #064e3b; /* emerald-900 */
+            color: white;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 h-screen flex flex-col">
+
+    <!-- Header Section -->
+    <header class="bg-emerald-950 text-white py-8 px-6 shadow-2xl relative overflow-hidden">
+        <div class="absolute top-0 right-0 p-4 opacity-10">
+            <svg class="w-32 h-32 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2Z"/>
+            </svg>
+        </div>
+        <div class="max-w-6xl mx-auto text-center relative z-10">
+            <h1 class="text-5xl font-bold tracking-widest mb-2 drop-shadow-lg">PAHALA</h1>
+            <p class="text-emerald-200 text-lg font-light italic">oleh: Muadib mahasin, S.Pd.I</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-emerald-100 shadow-sm">
+        <div class="max-w-4xl mx-auto flex justify-around p-2">
+            <button onclick="showPage('belajar')" id="btn-belajar" class="nav-btn active px-8 py-3 rounded-full font-semibold transition-all duration-300 hover:bg-emerald-50 text-emerald-900">
+                Belajar
+            </button>
+            <button onclick="showPage('tidur')" id="btn-tidur" class="nav-btn px-8 py-3 rounded-full font-semibold transition-all duration-300 hover:bg-emerald-50 text-emerald-900">
+                Tidur
+            </button>
+            <button onclick="showPage('pahala')" id="btn-pahala" class="nav-btn px-8 py-3 rounded-full font-semibold transition-all duration-300 hover:bg-emerald-50 text-emerald-900">
+                Pahala
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="flex-1 relative overflow-hidden flex items-center justify-center p-6 bg-emerald-50/30">
+        
+        <!-- Page: Belajar -->
+        <section id="page-belajar" class="page-content active max-w-5xl w-full bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col md:flex-row h-full max-h-[75vh]">
+            <div class="md:w-1/2 relative h-64 md:h-auto overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1584281723982-88b45c973544?q=80&w=1000&auto=format&fit=crop" alt="Belajar" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent"></div>
+            </div>
+            <div class="md:w-1/2 p-8 md:p-12 flex flex-col justify-center overflow-y-auto">
+                <h2 class="text-3xl font-bold text-emerald-900 mb-6 flex items-center">
+                    <span class="mr-3">📖</span> Menuntut Ilmu di Bulan Ramadhan
+                </h2>
+                <div class="space-y-4 text-gray-700 leading-relaxed text-lg">
+                    <p>Menuntut ilmu adalah kewajiban bagi setiap Muslim, terutama di bulan Ramadhan yang penuh berkah. Setiap detik yang dihabiskan untuk mempelajari Al-Qur'an dan Sunnah akan dilipatgandakan pahalanya oleh Allah SWT, menjadikannya investasi akhirat yang tak ternilai.</p>
+                    <p>Rasulullah SAW bersabda bahwa barangsiapa menempuh jalan untuk mencari ilmu, maka Allah akan memudahkan baginya jalan menuju surga. Ramadhan menjadi momentum emas untuk memperdalam pemahaman agama dan memperbaiki kualitas ibadah kita sehari-hari.</p>
+                    <p>Mari manfaatkan waktu luang di sela-sela ibadah puasa untuk membaca buku bermanfaat atau mendengarkan kajian islami. Dengan ilmu, puasa kita tidak hanya sekadar menahan lapar dan dahaga, tetapi juga menjadi sarana peningkatan kecerdasan spiritual yang hakiki.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page: Tidur -->
+        <section id="page-tidur" class="page-content max-w-5xl w-full bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col md:flex-row h-full max-h-[75vh]">
+            <div class="md:w-1/2 relative h-64 md:h-auto overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1541480601022-23057d16e48b?q=80&w=1000&auto=format&fit=crop" alt="Tidur" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent"></div>
+            </div>
+            <div class="md:w-1/2 p-8 md:p-12 flex flex-col justify-center overflow-y-auto">
+                <h2 class="text-3xl font-bold text-emerald-900 mb-6 flex items-center">
+                    <span class="mr-3">🌙</span> Adab Tidur Saat Berpuasa
+                </h2>
+                <div class="space-y-4 text-gray-700 leading-relaxed text-lg">
+                    <p>Sering kita dengar ungkapan bahwa tidurnya orang yang berpuasa adalah ibadah. Meskipun hadits ini diperselisihkan keshahihannya oleh para ulama, tidur yang diniatkan dengan tulus untuk menjaga stamina agar kuat menjalankan ibadah tetap dipandang sebagai hal yang baik.</p>
+                    <p>Namun, bukan berarti kita diperbolehkan menghabiskan seluruh waktu siang hari hanya dengan tidur. Keseimbangan sangat diperlukan agar produktivitas duniawi tetap terjaga dan berbagai kewajiban ibadah lainnya tidak terabaikan selama kita menjalankan kewajiban puasa.</p>
+                    <p>Tidur yang cukup di malam hari juga membantu kita untuk bangun sahur dengan kondisi segar dan melaksanakan shalat malam atau Tahajjud. Jadikanlah istirahat sebagai sarana pendukung kualitas ibadah kita di bulan yang suci ini agar tubuh tetap bugar untuk beramal.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page: Pahala -->
+        <section id="page-pahala" class="page-content max-w-5xl w-full bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col md:flex-row h-full max-h-[75vh]">
+            <div class="md:w-1/2 relative h-64 md:h-auto overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1564769625805-02119a50c426?q=80&w=1000&auto=format&fit=crop" alt="Pahala" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent"></div>
+            </div>
+            <div class="md:w-1/2 p-8 md:p-12 flex flex-col justify-center overflow-y-auto">
+                <h2 class="text-3xl font-bold text-emerald-900 mb-6 flex items-center">
+                    <span class="mr-3">✨</span> Keutamaan Pahala Ramadhan
+                </h2>
+                <div class="space-y-4 text-gray-700 leading-relaxed text-lg">
+                    <p>Allah SWT berjanji dalam hadits qudsi bahwa puasa adalah milik-Nya dan Dia sendiri yang akan memberikan ganjarannya secara langsung. Ini menunjukkan betapa istimewanya kedudukan pahala bagi orang-orang yang ikhlas menjalankan puasa hanya karena-Nya.</p>
+                    <p>Selain mendapatkan pengampunan dosa-dosa di masa lalu, orang yang berpuasa dengan benar akan diberikan hadiah berupa pintu khusus di surga kelak yang bernama Ar-Rayyan. Pintu kemuliaan ini hanya diperuntukkan bagi hamba-hamba yang menjaga puasanya.</p>
+                    <p>Setiap amal kebaikan yang dilakukan di bulan Ramadhan akan dilipatgandakan pahalanya mulai dari sepuluh hingga tujuh ratus kali lipat. Kesabaran dalam menahan hawa nafsu akan berbuah manis sebagai bentuk rahmat dan kasih sayang Allah yang tak terhingga.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-950 text-emerald-200 py-4 text-center text-sm border-t border-emerald-900">
+        <p>&copy; 2024 Dakwah Ramadhan. Semua Hak Dilindungi.</p>
+    </footer>
+
+    <script>
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page-content').forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show selected page
+            document.getElementById('page-' + pageId).classList.add('active');
+            
+            // Update button styles
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.getElementById('btn-' + pageId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
